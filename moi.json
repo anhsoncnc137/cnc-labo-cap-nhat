@@ -1,7 +1,7 @@
 {
- "file": "cnc-labo-3.14.3",
- "sha256": "edae4cd3066de4ac553a5770a1e21339bb2d842f14b1c170d4de83faf7a489e0",
- "sig": "TPjoOp7a0Q+75kZwCLBwuizKRQJfuRUPAI4lkzLCDXD56pMUA/P9hu9iHVs4TS0MSZ3Ga98e847AhmFaTB55Bg==",
+ "file": "cnc-labo-3.14.4",
+ "sha256": "8c4441779e24c81616b797df2307dfe50f94621f45a63cdf1af39aa41acc4f11",
+ "sig": "qEpBsBz92S/LN1CLCe1NT+4xCrBGUnG0ISi9FcXlh555WJVse0vf6kamS2EPddioxwYZZtQn+6lZX5jnjw+eBQ==",
  "size": 13965816,
- "ver": "3.14.3"
+ "ver": "3.14.4"
 }
